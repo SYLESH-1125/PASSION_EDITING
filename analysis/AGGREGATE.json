@@ -1,0 +1,801 @@
+[
+ {
+  "id": "EtXQqufHoAk",
+  "cat": "announcement",
+  "title": "JAILER",
+  "fps": "24/1",
+  "dur": 57.6,
+  "cuts": 6,
+  "cpm": 6.3,
+  "ar": 1.78,
+  "med": 86.0,
+  "p10": 65.8,
+  "p90": 557.2,
+  "onset": 0.167,
+  "chance": 0.17,
+  "bpm": 150.0,
+  "white": 0,
+  "black_runs": 0,
+  "text": 0,
+  "silences": [
+   [
+    1704,
+    22
+   ]
+  ],
+  "curve": [
+   657.0,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   86.0,
+   97.0,
+   65.5
+  ]
+ },
+ {
+  "id": "7aj8p-QzYQU",
+  "cat": "character_promo",
+  "title": "Vikram",
+  "fps": "24/1",
+  "dur": 15.1,
+  "cuts": 17,
+  "cpm": 67.7,
+  "ar": 2.15,
+  "med": 21.0,
+  "p10": 8.4,
+  "p90": 36.4,
+  "onset": 0.118,
+  "chance": 0.097,
+  "bpm": 138.5,
+  "white": 0,
+  "black_runs": 0,
+  "text": 1,
+  "silences": [],
+  "curve": [
+   30.0,
+   31.0,
+   32.0,
+   13.0,
+   13.8,
+   27.7,
+   null,
+   29.5,
+   20.0,
+   null
+  ]
+ },
+ {
+  "id": "EptnMYijPjc",
+  "cat": "countdown_promo",
+  "title": "#COOLIE - 100 Days to Go",
+  "fps": "24/1",
+  "dur": 27.1,
+  "cuts": 6,
+  "cpm": 13.3,
+  "ar": 2.39,
+  "med": 85.0,
+  "p10": 68.2,
+  "p90": 203.2,
+  "onset": 0.167,
+  "chance": 0.182,
+  "bpm": 112.5,
+  "white": 0,
+  "black_runs": 1,
+  "text": 0,
+  "silences": [],
+  "curve": [
+   85.0,
+   85.0,
+   85.0,
+   86.0,
+   164.0,
+   null,
+   152.5,
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "id": "Uw17HJkrGR0",
+  "cat": "first_glance",
+  "title": "VIKRAM - The First Glance",
+  "fps": "24/1",
+  "dur": 48.1,
+  "cuts": 30,
+  "cpm": 37.4,
+  "ar": 2.35,
+  "med": 39.0,
+  "p10": 21.0,
+  "p90": 121.2,
+  "onset": 0.2,
+  "chance": 0.207,
+  "bpm": 85.7,
+  "white": 0,
+  "black_runs": 13,
+  "text": 7,
+  "silences": [
+   [
+    0,
+    12
+   ],
+   [
+    1349,
+    95
+   ]
+  ],
+  "curve": [
+   39.0,
+   24.0,
+   33.5,
+   22.5,
+   47.0,
+   134.0,
+   96.0,
+   102.0,
+   null,
+   90.0
+  ]
+ },
+ {
+  "id": "oBlxdr1KbEA",
+  "cat": "glimpse",
+  "title": "Kanguva - Glimpse",
+  "fps": "24/1",
+  "dur": 141.1,
+  "cuts": 70,
+  "cpm": 29.8,
+  "ar": 2.39,
+  "med": 19.5,
+  "p10": 3.0,
+  "p90": 159.5,
+  "onset": 0.186,
+  "chance": 0.176,
+  "bpm": 112.5,
+  "white": 0,
+  "black_runs": 1,
+  "text": 0,
+  "silences": [
+   [
+    0,
+    182
+   ],
+   [
+    4200,
+    33
+   ]
+  ],
+  "curve": [
+   110.8,
+   57.0,
+   65.5,
+   81.0,
+   35.3,
+   54.0,
+   74.0,
+   52.7,
+   54.0,
+   53.0
+  ]
+ },
+ {
+  "id": "AvDrTyXNOxg",
+  "cat": "song_promo",
+  "title": "Jolly O Gymkhana - Fun dance promo",
+  "fps": "24/1",
+  "dur": 68.8,
+  "cuts": 28,
+  "cpm": 24.4,
+  "ar": 2.35,
+  "med": 46.0,
+  "p10": 25.0,
+  "p90": 156.2,
+  "onset": 0.179,
+  "chance": 0.252,
+  "bpm": 62.1,
+  "white": 0,
+  "black_runs": 0,
+  "text": 0,
+  "silences": [
+   [
+    238,
+    6
+   ],
+   [
+    257,
+    12
+   ],
+   [
+    372,
+    9
+   ],
+   [
+    406,
+    7
+   ],
+   [
+    514,
+    45
+   ],
+   [
+    568,
+    16
+   ],
+   [
+    654,
+    17
+   ],
+   [
+    1072,
+    6
+   ],
+   [
+    1080,
+    14
+   ],
+   [
+    1115,
+    8
+   ],
+   [
+    1142,
+    9
+   ],
+   [
+    1154,
+    7
+   ],
+   [
+    1219,
+    18
+   ],
+   [
+    1425,
+    8
+   ],
+   [
+    1464,
+    24
+   ],
+   [
+    1534,
+    7
+   ],
+   [
+    1545,
+    13
+   ],
+   [
+    1593,
+    10
+   ],
+   [
+    1678,
+    11
+   ],
+   [
+    1770,
+    6
+   ],
+   [
+    2045,
+    9
+   ],
+   [
+    2055,
+    8
+   ]
+  ],
+  "curve": [
+   84.0,
+   null,
+   58.0,
+   97.3,
+   43.0,
+   109.5,
+   71.5,
+   87.0,
+   31.8,
+   91.0
+  ]
+ },
+ {
+  "id": "qN3wfuPYTI4",
+  "cat": "song_promo",
+  "title": "LEO - Bloody Sweet Promo",
+  "fps": "24/1",
+  "dur": 168.6,
+  "cuts": 66,
+  "cpm": 23.5,
+  "ar": 2.39,
+  "med": 60.0,
+  "p10": 11.9,
+  "p90": 127.4,
+  "onset": 0.288,
+  "chance": 0.176,
+  "bpm": 62.1,
+  "white": 0,
+  "black_runs": 3,
+  "text": 6,
+  "silences": [
+   [
+    0,
+    20
+   ],
+   [
+    4957,
+    101
+   ]
+  ],
+  "curve": [
+   165.0,
+   73.1,
+   97.8,
+   59.0,
+   27.9,
+   84.0,
+   89.2,
+   86.0,
+   147.5,
+   60.0
+  ]
+ },
+ {
+  "id": "sKdHm-VOqww",
+  "cat": "song_promo",
+  "title": "Hukum - Jailer Second Single PROMO",
+  "fps": "24/1",
+  "dur": 47.2,
+  "cuts": 11,
+  "cpm": 14.0,
+  "ar": 1.9,
+  "med": 68.0,
+  "p10": 3.9,
+  "p90": 171.5,
+  "onset": 0.091,
+  "chance": 0.184,
+  "bpm": 100.0,
+  "white": 0,
+  "black_runs": 1,
+  "text": 2,
+  "silences": [
+   [
+    1317,
+    97
+   ]
+  ],
+  "curve": [
+   518.0,
+   null,
+   null,
+   133.0,
+   85.0,
+   41.7,
+   38.0,
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "id": "UTiXQcrLlv4",
+  "cat": "teaser",
+  "title": "Master - Official Teaser",
+  "fps": "24/1",
+  "dur": 90.9,
+  "cuts": 82,
+  "cpm": 54.1,
+  "ar": 2.39,
+  "med": 32.5,
+  "p10": 12.0,
+  "p90": 63.8,
+  "onset": 0.341,
+  "chance": 0.227,
+  "bpm": 100.0,
+  "white": 0,
+  "black_runs": 18,
+  "text": 1,
+  "silences": [
+   [
+    0,
+    7
+   ],
+   [
+    2632,
+    93
+   ]
+  ],
+  "curve": [
+   59.0,
+   63.0,
+   36.5,
+   31.0,
+   58.5,
+   31.3,
+   38.3,
+   15.3,
+   37.9,
+   34.8
+  ]
+ },
+ {
+  "id": "6xqNk5Sf5jo",
+  "cat": "title_teaser",
+  "title": "COOLIE - #Thalaivar171 Title Teaser",
+  "fps": "24/1",
+  "dur": 196.1,
+  "cuts": 45,
+  "cpm": 13.8,
+  "ar": 2.39,
+  "med": 84.0,
+  "p10": 34.0,
+  "p90": 299.0,
+  "onset": 0.244,
+  "chance": 0.224,
+  "bpm": 163.6,
+  "white": 0,
+  "black_runs": 2,
+  "text": 4,
+  "silences": [
+   [
+    105,
+    51
+   ],
+   [
+    159,
+    11
+   ],
+   [
+    510,
+    6
+   ],
+   [
+    681,
+    7
+   ],
+   [
+    965,
+    27
+   ],
+   [
+    999,
+    19
+   ],
+   [
+    1027,
+    9
+   ],
+   [
+    3465,
+    10
+   ],
+   [
+    4219,
+    20
+   ],
+   [
+    5597,
+    8
+   ]
+  ],
+  "curve": [
+   72.1,
+   395.5,
+   123.0,
+   103.7,
+   104.5,
+   62.9,
+   88.7,
+   265.7,
+   228.0,
+   null
+  ]
+ },
+ {
+  "id": "NXSigiaZ0W0",
+  "cat": "title_teaser",
+  "title": "VIKRAM - Official Title Teaser",
+  "fps": "24/1",
+  "dur": 142.1,
+  "cuts": 62,
+  "cpm": 26.2,
+  "ar": 2.39,
+  "med": 36.0,
+  "p10": 13.0,
+  "p90": 120.0,
+  "onset": 0.306,
+  "chance": 0.235,
+  "bpm": 85.7,
+  "white": 0,
+  "black_runs": 4,
+  "text": 1,
+  "silences": [
+   [
+    0,
+    13
+   ],
+   [
+    3403,
+    81
+   ]
+  ],
+  "curve": [
+   150.7,
+   75.0,
+   58.4,
+   24.6,
+   102.6,
+   38.0,
+   159.3,
+   null,
+   47.2,
+   22.0
+  ]
+ },
+ {
+  "id": "QYveXoqd-zY",
+  "cat": "title_teaser",
+  "title": "Kanguva - Title Announcement",
+  "fps": "24/1",
+  "dur": 72.8,
+  "cuts": 29,
+  "cpm": 23.9,
+  "ar": 2.35,
+  "med": 23.5,
+  "p10": 3.0,
+  "p90": 208.4,
+  "onset": 0.276,
+  "chance": 0.179,
+  "bpm": 66.7,
+  "white": 0,
+  "black_runs": 0,
+  "text": 6,
+  "silences": [
+   [
+    2155,
+    30
+   ]
+  ],
+  "curve": [
+   248.0,
+   22.5,
+   23.4,
+   110.0,
+   349.0,
+   null,
+   535.0,
+   null,
+   32.0,
+   6.0
+  ]
+ },
+ {
+  "id": "1_iUFT3nWHk",
+  "cat": "trailer",
+  "title": "Master - Official Trailer",
+  "fps": "24/1",
+  "dur": 166.6,
+  "cuts": 109,
+  "cpm": 39.2,
+  "ar": 2.35,
+  "med": 38.0,
+  "p10": 14.0,
+  "p90": 68.5,
+  "onset": 0.22,
+  "chance": 0.209,
+  "bpm": 66.7,
+  "white": 0,
+  "black_runs": 0,
+  "text": 4,
+  "silences": [
+   [
+    4600,
+    101
+   ]
+  ],
+  "curve": [
+   48.4,
+   34.9,
+   39.7,
+   33.6,
+   61.5,
+   38.6,
+   34.3,
+   41.2,
+   83.4,
+   130.0
+  ]
+ },
+ {
+  "id": "OKBMCL-frPU",
+  "cat": "trailer",
+  "title": "VIKRAM - Official Trailer",
+  "fps": "24/1",
+  "dur": 158.1,
+  "cuts": 136,
+  "cpm": 51.6,
+  "ar": 2.35,
+  "med": 30.0,
+  "p10": 8.0,
+  "p90": 54.7,
+  "onset": 0.257,
+  "chance": 0.18,
+  "bpm": 62.1,
+  "white": 0,
+  "black_runs": 12,
+  "text": 12,
+  "silences": [
+   [
+    4683,
+    60
+   ]
+  ],
+  "curve": [
+   27.8,
+   31.3,
+   33.1,
+   40.6,
+   35.6,
+   49.0,
+   23.1,
+   20.6,
+   37.6,
+   90.0
+  ]
+ },
+ {
+  "id": "Po3jStA673E",
+  "cat": "trailer",
+  "title": "LEO - Official Trailer",
+  "fps": "24/1",
+  "dur": 161.3,
+  "cuts": 145,
+  "cpm": 53.9,
+  "ar": 2.39,
+  "med": 33.5,
+  "p10": 8.700000000000001,
+  "p90": 58.3,
+  "onset": 0.283,
+  "chance": 0.216,
+  "bpm": 62.1,
+  "white": 0,
+  "black_runs": 10,
+  "text": 14,
+  "silences": [
+   [
+    0,
+    14
+   ],
+   [
+    4510,
+    11
+   ],
+   [
+    4831,
+    6
+   ]
+  ],
+  "curve": [
+   32.7,
+   33.2,
+   31.8,
+   43.2,
+   26.5,
+   28.5,
+   42.3,
+   33.1,
+   31.0,
+   46.8
+  ]
+ },
+ {
+  "id": "Y5BeWdODPqo",
+  "cat": "trailer",
+  "title": "JAILER - Official ShowCase",
+  "fps": "24/1",
+  "dur": 135.4,
+  "cuts": 109,
+  "cpm": 48.3,
+  "ar": 2.35,
+  "med": 25.0,
+  "p10": 3.0,
+  "p90": 71.9,
+  "onset": 0.165,
+  "chance": 0.169,
+  "bpm": 100.0,
+  "white": 0,
+  "black_runs": 14,
+  "text": 7,
+  "silences": [
+   [
+    280,
+    15
+   ],
+   [
+    320,
+    11
+   ],
+   [
+    358,
+    7
+   ],
+   [
+    2801,
+    46
+   ],
+   [
+    2895,
+    18
+   ],
+   [
+    2918,
+    6
+   ],
+   [
+    2941,
+    56
+   ],
+   [
+    3033,
+    20
+   ],
+   [
+    4053,
+    10
+   ]
+  ],
+  "curve": [
+   27.7,
+   47.5,
+   17.8,
+   41.3,
+   52.3,
+   25.2,
+   26.8,
+   59.0,
+   62.7,
+   25.7
+  ]
+ },
+ {
+  "id": "qeVfT2iLiu0",
+  "cat": "trailer",
+  "title": "Coolie - Official Trailer",
+  "fps": "24/1",
+  "dur": 182.1,
+  "cuts": 147,
+  "cpm": 48.4,
+  "ar": 2.39,
+  "med": 33.0,
+  "p10": 9.9,
+  "p90": 60.2,
+  "onset": 0.177,
+  "chance": 0.197,
+  "bpm": 120.0,
+  "white": 0,
+  "black_runs": 14,
+  "text": 12,
+  "silences": [
+   [
+    5139,
+    7
+   ]
+  ],
+  "curve": [
+   49.5,
+   26.2,
+   44.2,
+   34.8,
+   33.0,
+   35.4,
+   49.0,
+   33.1,
+   29.0,
+   39.9
+  ]
+ }
+]

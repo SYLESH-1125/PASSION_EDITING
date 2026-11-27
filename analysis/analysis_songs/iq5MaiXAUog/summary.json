@@ -1,0 +1,144 @@
+{
+ "file": "iq5MaiXAUog.mp4",
+ "fps": 24.0,
+ "fps_str": "24/1",
+ "w": 1280,
+ "h": 720,
+ "duration": 33.041995,
+ "frames": 791,
+ "cuts": 25,
+ "letterbox_px": [
+  0,
+  0
+ ],
+ "active_aspect": 1.78,
+ "shot_len_f30": {
+  "median": 4.5,
+  "mean": 54.7,
+  "p10": 2.0,
+  "p90": 161.0,
+  "min": 2,
+  "max": 242
+ },
+ "cuts_per_min": 45.4,
+ "black_runs": [
+  {
+   "start_s": 14.833,
+   "start_f30": 445,
+   "len_f30": 3
+  },
+  {
+   "start_s": 15.0,
+   "start_f30": 450,
+   "len_f30": 2
+  },
+  {
+   "start_s": 15.167,
+   "start_f30": 455,
+   "len_f30": 3
+  },
+  {
+   "start_s": 15.333,
+   "start_f30": 460,
+   "len_f30": 2
+  },
+  {
+   "start_s": 15.5,
+   "start_f30": 465,
+   "len_f30": 3
+  },
+  {
+   "start_s": 15.667,
+   "start_f30": 470,
+   "len_f30": 2
+  },
+  {
+   "start_s": 15.833,
+   "start_f30": 475,
+   "len_f30": 3
+  },
+  {
+   "start_s": 16.0,
+   "start_f30": 480,
+   "len_f30": 2
+  },
+  {
+   "start_s": 16.167,
+   "start_f30": 485,
+   "len_f30": 1
+  }
+ ],
+ "white_flashes": [
+  {
+   "start_s": 29.958,
+   "start_f30": 899,
+   "len_native": 72
+  }
+ ],
+ "cuts_on_audio_onset_ratio": 0.32,
+ "onset_chance_ratio": 0.18,
+ "audio": {
+  "bpm_est": 180.0,
+  "onsets": 36,
+  "silences": [
+   {
+    "start_s": 24.233,
+    "start_f30": 727,
+    "len_f30": 264
+   }
+  ],
+  "peak_db": -0.6
+ },
+ "pacing_curve": [
+  {
+   "decile": 0,
+   "cuts": 2,
+   "mean_len_f30": 78.0
+  },
+  {
+   "decile": 1,
+   "cuts": 2,
+   "mean_len_f30": 122.5
+  },
+  {
+   "decile": 2,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 3,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 4,
+   "cuts": 10,
+   "mean_len_f30": 20.6
+  },
+  {
+   "decile": 5,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 6,
+   "cuts": 1,
+   "mean_len_f30": 177.0
+  },
+  {
+   "decile": 7,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 8,
+   "cuts": 1,
+   "mean_len_f30": 91.0
+  },
+  {
+   "decile": 9,
+   "cuts": 0,
+   "mean_len_f30": null
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+# Reference videos analysed (not included - copyrighted; fetch with yt-dlp for private analysis)
+
+| set | title | channel | url |
+|---|---|---|---|
+| lyric_vs | JAILER - Hukum Lyric Video | Superstar Rajinikanth | Sun Pictures | Anirudh | Ne | Sun TV | https://www.youtube.com/watch?v=1F3hm6MfR1k |
+| lyric_vs | Don - Jalabulajangu Lyric | Sivakarthikeyan | Anirudh Ravichander | Cibi Chakara | Sony Music South | https://www.youtube.com/watch?v=2VOL-VWXMnQ |
+| lyric_vs | Monica - Lyric Video| COOLIE | Superstar Rajinikanth | Sun Pictures | Lokesh | A | Sun TV | https://www.youtube.com/watch?v=2qCpY38ompo |
+| lyric_vs | LEO - Naa Ready Song Video | Thalapathy Vijay | Lokesh Kanagaraj | Anirudh Ravic | Sony Music South | https://www.youtube.com/watch?v=3wDiqlTNlfQ |
+| lyric_vs | Don - Jalabulajangu Video | Sivakarthikeyan | Anirudh Ravichander | SonyMusicSouthVEVO | https://www.youtube.com/watch?v=6KzeuDstzOY |
+| lyric_vs | LEO - Badass Lyric | Thalapathy Vijay | Lokesh Kanagaraj | Anirudh Ravichander | Sony Music South | https://www.youtube.com/watch?v=IqwIOlhfCak |
+| lyric_vs | JAILER - Kaavaalaa Lyric Video | Superstar Rajinikanth | Sun Pictures | Anirudh  | Sun TV | https://www.youtube.com/watch?v=RVLNBVK8auM |
+| lyric_vs | Leo - Badass Video | Thalapathy Vijay | Anirudh Ravichander | SonyMusicSouthVEVO | https://www.youtube.com/watch?v=ZdMZ40GSVmc |
+| lyric_vs | Monica - Video Song | COOLIE | Superstar Rajinikanth | Sun Pictures | Lokesh | A | Sun TV | https://www.youtube.com/watch?v=neOasLBWoy0 |
+| lyric_vs | LEO - Naa Ready Lyric Video | Thalapathy Vijay | Lokesh Kanagaraj | Anirudh Ravi | Sony Music South | https://www.youtube.com/watch?v=szvt1vD0Uug |
+| lyric_vs | Master - Vaathi Coming Lyric | Thalapathy Vijay | Anirudh Ravichander | Lokesh K | Sony Music South | https://www.youtube.com/watch?v=vxzfsBDx590 |
+| raw | Master - Official Trailer |Thalapathy Vijay, Vijay Sethupathi |Lokesh Kanagaraj  | Prime Video India | https://www.youtube.com/watch?v=1_iUFT3nWHk |
+| raw | COOLIE - #Thalaivar171 Title Teaser | Superstar Rajinikanth| Sun Pictures| Lokes | Sun TV | https://www.youtube.com/watch?v=6xqNk5Sf5jo |
+| raw | Vikram | Rolex Sir Promo | Kamal Haasan | Suriya | Vijay Sethupathi| Lokesh Kana | Raaj Kamal Films International | https://www.youtube.com/watch?v=7aj8p-QzYQU |
+| raw | Jolly O Gymkhana - Fun dance promo | Beast | Thalapathy Vijay | Sun Pictures | N | Sun TV | https://www.youtube.com/watch?v=AvDrTyXNOxg |
+| raw | #COOLIE - 100 Days to Go | Superstar Rajinikanth | Sun Pictures | Lokesh | Aniru | Sun TV | https://www.youtube.com/watch?v=EptnMYijPjc |
+| raw | JAILER | #Thalaivar169 Announcement | Superstar Rajinikanth | Sun Pictures | Nel | Sun TV | https://www.youtube.com/watch?v=EtXQqufHoAk |
+| raw | VIKRAM - Official Title Teaser | #KamalHaasan232 | Kamal Haasan | Lokesh Kanagar | Raaj Kamal Films International | https://www.youtube.com/watch?v=NXSigiaZ0W0 |
+| raw | VIKRAM - Official Trailer | Kamal Haasan | VijaySethupathi, FahadhFaasil | Lokes | Sony Music South | https://www.youtube.com/watch?v=OKBMCL-frPU |
+| raw | LEO - Official Trailer | Thalapathy Vijay | Lokesh Kanagaraj | Anirudh Ravichand | Sun TV | https://www.youtube.com/watch?v=Po3jStA673E |
+| raw | Kanguva - Title Announcement | Suriya | Siva | Devi Sri Prasad | Studio Green |  | Saregama Tamil | https://www.youtube.com/watch?v=QYveXoqd-zY |
+| raw | Master - Official Teaser | Thalapathy Vijay | Anirudh Ravichander | Lokesh Kanag | Sun TV | https://www.youtube.com/watch?v=UTiXQcrLlv4 |
+| raw | VIKRAM - The First Glance | #KamalHaasan232 | Kamal Haasan | Lokesh Kanagaraj |  | Sony Music South | https://www.youtube.com/watch?v=Uw17HJkrGR0 |
+| raw | JAILER - Official ShowCase | Superstar Rajinikanth | Sun Pictures | Anirudh | Ne | Sun TV | https://www.youtube.com/watch?v=Y5BeWdODPqo |
+| raw | Kanguva - Glimpse | Suriya, Disha Patani | Devi Sri Prasad | Siva | Studio Green | Saregama Tamil | https://www.youtube.com/watch?v=oBlxdr1KbEA |
+| raw | LEO - Bloody Sweet Promo | Thalapathy Vijay | Lokesh Kanagaraj | Anirudh | Sony Music South | https://www.youtube.com/watch?v=qN3wfuPYTI4 |
+| raw | Coolie - Official Trailer | Superstar Rajinikanth | Sun Pictures | Lokesh | Anir | Sun TV | https://www.youtube.com/watch?v=qeVfT2iLiu0 |
+| raw | Hukum - Jailer Second Single PROMO | Superstar Rajinikanth | Sun Pictures | Nels | Sun TV | https://www.youtube.com/watch?v=sKdHm-VOqww |
+| songs | Arabic Kuthu - Beast First Single Promo | Thalapathy Vijay | Sun Pictures | Nels | Sun TV | https://www.youtube.com/watch?v=-aVdxDDrcTc |
+| songs | Kaavaalaa - Jailer First Single PROMO | Superstar Rajinikanth | Sun Pictures | N | Sun TV | https://www.youtube.com/watch?v=7qzRkFqVl3k |
+| songs | Arabic Kuthu | Halamithi Habibo -Lyric Video| Beast| Thalapathy Vijay| Sun Pictu | Sun TV | https://www.youtube.com/watch?v=8FAUEv_E_xQ |
+| songs | Don - Jalabulajangu Promo | Sivakarthikeyan | Anirudh Ravichander | Cibi Chakara | Sony Music South | https://www.youtube.com/watch?v=EyOADOzeRIk |
+| songs | Master - Vaathi Coming Video Song Promo | Thalapathy Vijay | Anirudh Ravichander | Sony Music South | https://www.youtube.com/watch?v=LIC9owkUF4A |
+| songs | #COOLIE - Chikitu Vibe | Superstar Rajinikanth | Sun Pictures | Lokesh | Anirudh | Sun TV | https://www.youtube.com/watch?v=V7BAEURmPvA |
+| songs | Don - Jalabulajangu Video Promo | Sivakarthikeyan | Anirudh Ravichander | Cibi C | Sony Music South | https://www.youtube.com/watch?v=fAZMxYP25Xc |
+| songs | LEO - Badass Glimpse | Thalapathy Vijay | Lokesh Kanagaraj | Anirudh Ravichander | Sony Music South | https://www.youtube.com/watch?v=iQrXB0DBZsY |
+| songs | LEO - Naa Ready Promo | Thalapathy Vijay | Lokesh Kanagaraj | Anirudh Ravichande | Sony Music South | https://www.youtube.com/watch?v=iq5MaiXAUog |
+| songs | JAILER - Kaavaalaa Video Song | Superstar Rajinikanth | Sun Pictures | Anirudh | | Sun TV | https://www.youtube.com/watch?v=lM8h5Mm6ODo |
+| songs | Chikitu Music Video - Promo | COOLIE | Superstar Rajinikanth | Sun Pictures | Lo | Sun TV | https://www.youtube.com/watch?v=qIZsGtTYxJ4 |
+| songs | Maari 2 - Rowdy Baby (Video Promo) | Dhanush | Yuvan Shankar Raja | Balaji Mohan | Wunderbar Films | https://www.youtube.com/watch?v=sn2IQ4AwsTs |
+| songs | Ranjithame - Varisu Song Promo (Tamil) | Thalapathy Vijay | Rashmika | Vamshi Pa | T-Series | https://www.youtube.com/watch?v=t0hPzfc1pLU |
+| songs | Monica Song - Promo | COOLIE | Superstar Rajinikanth | Sun Pictures | Lokesh | A | Sun TV | https://www.youtube.com/watch?v=tza4toZcExA |
+| vizhi | Lost in a sea of sunflowers  | Unreal Engine Short Film | Sobi Animation | https://www.youtube.com/watch?v=-dkSi5s6lXs |
+| vizhi | Vizhi Veekura Animated Music Video | Unreal Enngine 5 | No Ai | Mr PK | https://www.youtube.com/watch?v=_R540cTgZdc |
+| vizhi | ​@SaiAbhyankkar - Vizhi Veekura (Music Video)| Saanve Megghana| Sai Smriti|Adesh | Think Music India | https://www.youtube.com/watch?v=_e45NEdNMXE |
+| vizhi | Vizhi Veekura My Version | d_edytor on wheels | https://www.youtube.com/watch?v=uPPYtfSrZXU |
+| vizhi | vizhi veekura Song Animation  #vizhiveekura #saiabhyankkar  #blender #animation | PrototypesOfPrakash | https://www.youtube.com/watch?v=zREez345qw8 |

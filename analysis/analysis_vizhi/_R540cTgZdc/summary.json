@@ -1,0 +1,86 @@
+{
+ "file": "_R540cTgZdc.mp4",
+ "fps": 60.0,
+ "fps_str": "60/1",
+ "w": 1620,
+ "h": 1080,
+ "duration": 22.337596,
+ "frames": 1338,
+ "cuts": 5,
+ "letterbox_px": [
+  0,
+  0
+ ],
+ "active_aspect": 1.5,
+ "shot_len_f30": {
+  "median": 20.0,
+  "mean": 114.8,
+  "p10": 12.8,
+  "p90": 295.20000000000005,
+  "min": 12,
+  "max": 420
+ },
+ "cuts_per_min": 13.4,
+ "black_runs": [],
+ "white_flashes": [],
+ "cuts_on_audio_onset_ratio": 0.0,
+ "onset_chance_ratio": 0.066,
+ "audio": {
+  "bpm_est": 112.5,
+  "onsets": 9,
+  "silences": [],
+  "peak_db": -1.7
+ },
+ "pacing_curve": [
+  {
+   "decile": 0,
+   "cuts": 1,
+   "mean_len_f30": 420.0
+  },
+  {
+   "decile": 1,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 2,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 3,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 4,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 5,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 6,
+   "cuts": 4,
+   "mean_len_f30": 38.5
+  },
+  {
+   "decile": 7,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 8,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 9,
+   "cuts": 0,
+   "mean_len_f30": null
+  }
+ ]
+}

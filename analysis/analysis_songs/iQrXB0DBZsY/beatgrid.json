@@ -1,0 +1,40 @@
+{
+ "summary": {
+  "bpm": 93.12,
+  "beat_len_f30": 19.33,
+  "beat_confidence": 7.73,
+  "cuts": 3,
+  "on_beat_ratio": 0.333,
+  "on_beat_or_half_ratio": 0.333,
+  "chance_on_beat": 0.155,
+  "chance_on_beat_or_half": 0.31,
+  "bar_share_of_on_beat": 0.0,
+  "positions": {
+   "off": 2,
+   "beat": 1
+  },
+  "mean_signed_offset_on_grid_f30": -1.36,
+  "shot_len_beats_median": 4.33,
+  "shot_len_beats_hist": {
+   "4.0": 1,
+   "4.5": 1
+  }
+ },
+ "cuts": [
+  {
+   "t": 18.0,
+   "off_f30": -4.04,
+   "pos": "off"
+  },
+  {
+   "t": 20.667,
+   "off_f30": -1.36,
+   "pos": "beat"
+  },
+  {
+   "t": 23.583,
+   "off_f30": 43.63,
+   "pos": "off"
+  }
+ ]
+}

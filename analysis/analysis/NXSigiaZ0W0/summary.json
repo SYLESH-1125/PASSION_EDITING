@@ -1,0 +1,118 @@
+{
+ "file": "NXSigiaZ0W0.mp4",
+ "fps": 24.0,
+ "fps_str": "24/1",
+ "w": 1280,
+ "h": 720,
+ "duration": 142.059683,
+ "frames": 3408,
+ "cuts": 62,
+ "letterbox_px": [
+  92,
+  92
+ ],
+ "active_aspect": 2.39,
+ "shot_len_f30": {
+  "median": 36.0,
+  "mean": 64.2,
+  "p10": 13.0,
+  "p90": 120.0,
+  "min": 9,
+  "max": 575
+ },
+ "cuts_per_min": 26.2,
+ "black_runs": [
+  {
+   "start_s": 94.125,
+   "start_f30": 2824,
+   "len_f30": 8
+  },
+  {
+   "start_s": 96.292,
+   "start_f30": 2889,
+   "len_f30": 9
+  },
+  {
+   "start_s": 98.042,
+   "start_f30": 2941,
+   "len_f30": 9
+  },
+  {
+   "start_s": 130.833,
+   "start_f30": 3925,
+   "len_f30": 20
+  }
+ ],
+ "white_flashes": [],
+ "cuts_on_audio_onset_ratio": 0.306,
+ "onset_chance_ratio": 0.235,
+ "audio": {
+  "bpm_est": 85.7,
+  "onsets": 204,
+  "silences": [
+   {
+    "start_s": 0.0,
+    "start_f30": 0,
+    "len_f30": 13
+   },
+   {
+    "start_s": 113.433,
+    "start_f30": 3403,
+    "len_f30": 81
+   }
+  ],
+  "peak_db": -0.2
+ },
+ "pacing_curve": [
+  {
+   "decile": 0,
+   "cuts": 3,
+   "mean_len_f30": 150.7
+  },
+  {
+   "decile": 1,
+   "cuts": 6,
+   "mean_len_f30": 75.0
+  },
+  {
+   "decile": 2,
+   "cuts": 7,
+   "mean_len_f30": 58.4
+  },
+  {
+   "decile": 3,
+   "cuts": 16,
+   "mean_len_f30": 24.6
+  },
+  {
+   "decile": 4,
+   "cuts": 5,
+   "mean_len_f30": 102.6
+  },
+  {
+   "decile": 5,
+   "cuts": 9,
+   "mean_len_f30": 38.0
+  },
+  {
+   "decile": 6,
+   "cuts": 6,
+   "mean_len_f30": 159.3
+  },
+  {
+   "decile": 7,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 8,
+   "cuts": 8,
+   "mean_len_f30": 47.2
+  },
+  {
+   "decile": 9,
+   "cuts": 1,
+   "mean_len_f30": 22.0
+  }
+ ]
+}

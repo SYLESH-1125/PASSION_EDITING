@@ -1,0 +1,147 @@
+{
+ "summary": {
+  "bpm": 82.69,
+  "beat_len_f30": 21.77,
+  "beat_confidence": 5.38,
+  "cuts": 24,
+  "on_beat_ratio": 0.125,
+  "on_beat_or_half_ratio": 0.125,
+  "chance_on_beat": 0.138,
+  "chance_on_beat_or_half": 0.276,
+  "bar_share_of_on_beat": 0.0,
+  "positions": {
+   "off": 21,
+   "beat": 3
+  },
+  "mean_signed_offset_on_grid_f30": 1.01,
+  "shot_len_beats_median": 1.9,
+  "shot_len_beats_hist": {
+   "2.0": 9,
+   "1.5": 8,
+   "1.0": 3,
+   "2.5": 3
+  }
+ },
+ "cuts": [
+  {
+   "t": 0.917,
+   "off_f30": -3.84,
+   "pos": "off"
+  },
+  {
+   "t": 2.375,
+   "off_f30": -3.29,
+   "pos": "off"
+  },
+  {
+   "t": 3.958,
+   "off_f30": 1.01,
+   "pos": "beat"
+  },
+  {
+   "t": 5.208,
+   "off_f30": -5.2,
+   "pos": "off"
+  },
+  {
+   "t": 6.583,
+   "off_f30": -7.48,
+   "pos": "off"
+  },
+  {
+   "t": 7.5,
+   "off_f30": -1.92,
+   "pos": "off"
+  },
+  {
+   "t": 8.333,
+   "off_f30": 3.92,
+   "pos": "off"
+  },
+  {
+   "t": 10.0,
+   "off_f30": -3.02,
+   "pos": "off"
+  },
+  {
+   "t": 10.917,
+   "off_f30": -3.72,
+   "pos": "off"
+  },
+  {
+   "t": 12.375,
+   "off_f30": -3.17,
+   "pos": "off"
+  },
+  {
+   "t": 13.958,
+   "off_f30": 0.95,
+   "pos": "beat"
+  },
+  {
+   "t": 15.208,
+   "off_f30": -5.26,
+   "pos": "off"
+  },
+  {
+   "t": 16.583,
+   "off_f30": -7.54,
+   "pos": "off"
+  },
+  {
+   "t": 17.5,
+   "off_f30": -1.8,
+   "pos": "off"
+  },
+  {
+   "t": 18.333,
+   "off_f30": 3.86,
+   "pos": "off"
+  },
+  {
+   "t": 20.0,
+   "off_f30": -3.08,
+   "pos": "off"
+  },
+  {
+   "t": 20.917,
+   "off_f30": -3.78,
+   "pos": "off"
+  },
+  {
+   "t": 22.375,
+   "off_f30": -3.23,
+   "pos": "off"
+  },
+  {
+   "t": 23.958,
+   "off_f30": 1.07,
+   "pos": "beat"
+  },
+  {
+   "t": 25.208,
+   "off_f30": -5.14,
+   "pos": "off"
+  },
+  {
+   "t": 26.583,
+   "off_f30": -7.26,
+   "pos": "off"
+  },
+  {
+   "t": 27.5,
+   "off_f30": -1.69,
+   "pos": "off"
+  },
+  {
+   "t": 28.333,
+   "off_f30": 23.3,
+   "pos": "off"
+  },
+  {
+   "t": 30.0,
+   "off_f30": 73.31,
+   "pos": "off"
+  }
+ ]
+}

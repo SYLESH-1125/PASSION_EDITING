@@ -1,0 +1,139 @@
+{
+ "file": "RVLNBVK8auM.mp4",
+ "fps": 24.0,
+ "fps_str": "24/1",
+ "w": 1280,
+ "h": 720,
+ "duration": 192.841723,
+ "frames": 4627,
+ "cuts": 136,
+ "letterbox_px": [
+  0,
+  0
+ ],
+ "active_aspect": 1.78,
+ "shot_len_f30": {
+  "median": 29.5,
+  "mean": 42.5,
+  "p10": 11.0,
+  "p90": 93.0,
+  "min": 2,
+  "max": 275
+ },
+ "cuts_per_min": 42.3,
+ "black_runs": [
+  {
+   "start_s": 192.708,
+   "start_f30": 5781,
+   "len_f30": 3
+  }
+ ],
+ "white_flashes": [
+  {
+   "start_s": 172.25,
+   "start_f30": 5168,
+   "len_native": 1
+  },
+  {
+   "start_s": 172.333,
+   "start_f30": 5170,
+   "len_native": 1
+  }
+ ],
+ "cuts_on_audio_onset_ratio": 0.287,
+ "onset_chance_ratio": 0.27,
+ "audio": {
+  "bpm_est": 66.7,
+  "onsets": 315,
+  "silences": [
+   {
+    "start_s": 0.0,
+    "start_f30": 0,
+    "len_f30": 56
+   },
+   {
+    "start_s": 60.633,
+    "start_f30": 1819,
+    "len_f30": 9
+   },
+   {
+    "start_s": 93.133,
+    "start_f30": 2794,
+    "len_f30": 16
+   },
+   {
+    "start_s": 101.5,
+    "start_f30": 3045,
+    "len_f30": 8
+   },
+   {
+    "start_s": 138.833,
+    "start_f30": 4165,
+    "len_f30": 7
+   },
+   {
+    "start_s": 169.733,
+    "start_f30": 5092,
+    "len_f30": 42
+   },
+   {
+    "start_s": 187.933,
+    "start_f30": 5638,
+    "len_f30": 147
+   }
+  ],
+  "peak_db": 0.6
+ },
+ "pacing_curve": [
+  {
+   "decile": 0,
+   "cuts": 25,
+   "mean_len_f30": 23.8
+  },
+  {
+   "decile": 1,
+   "cuts": 8,
+   "mean_len_f30": 71.0
+  },
+  {
+   "decile": 2,
+   "cuts": 12,
+   "mean_len_f30": 54.3
+  },
+  {
+   "decile": 3,
+   "cuts": 8,
+   "mean_len_f30": 66.5
+  },
+  {
+   "decile": 4,
+   "cuts": 18,
+   "mean_len_f30": 32.9
+  },
+  {
+   "decile": 5,
+   "cuts": 17,
+   "mean_len_f30": 31.5
+  },
+  {
+   "decile": 6,
+   "cuts": 9,
+   "mean_len_f30": 76.1
+  },
+  {
+   "decile": 7,
+   "cuts": 17,
+   "mean_len_f30": 38.2
+  },
+  {
+   "decile": 8,
+   "cuts": 10,
+   "mean_len_f30": 58.5
+  },
+  {
+   "decile": 9,
+   "cuts": 12,
+   "mean_len_f30": 32.2
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "file": "zREez345qw8.mp4",
+ "fps": 30.0,
+ "fps_str": "30/1",
+ "w": 1920,
+ "h": 1080,
+ "duration": 13.815873,
+ "frames": 413,
+ "cuts": 0,
+ "letterbox_px": [
+  0,
+  0
+ ],
+ "active_aspect": 1.78,
+ "shot_len_f30": {
+  "median": 413.0,
+  "mean": 413.0,
+  "p10": 413.0,
+  "p90": 413.0,
+  "min": 413,
+  "max": 413
+ },
+ "cuts_per_min": 0.0,
+ "black_runs": [],
+ "white_flashes": [],
+ "cuts_on_audio_onset_ratio": 0.0,
+ "onset_chance_ratio": 0.0,
+ "audio": {
+  "bpm_est": 180.0,
+  "onsets": 0,
+  "silences": [
+   {
+    "start_s": 0.0,
+    "start_f30": 0,
+    "len_f30": 414
+   }
+  ],
+  "peak_db": -120.0
+ },
+ "pacing_curve": [
+  {
+   "decile": 0,
+   "cuts": 1,
+   "mean_len_f30": 413.0
+  },
+  {
+   "decile": 1,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 2,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 3,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 4,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 5,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 6,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 7,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 8,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 9,
+   "cuts": 0,
+   "mean_len_f30": null
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "i": 0,
+  "start_s": 0.0,
+  "end_s": 3.542,
+  "start_f30": 0,
+  "len_frames_native": 85,
+  "len_f30": 106,
+  "kind": "picture",
+  "luma_mean": 126.5,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 1,
+  "start_s": 3.542,
+  "end_s": 4.667,
+  "start_f30": 106,
+  "len_frames_native": 27,
+  "len_f30": 34,
+  "kind": "picture",
+  "luma_mean": 119.3,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 2,
+  "start_s": 4.667,
+  "end_s": 5.75,
+  "start_f30": 140,
+  "len_frames_native": 26,
+  "len_f30": 32,
+  "kind": "picture",
+  "luma_mean": 121.0,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 3,
+  "start_s": 5.75,
+  "end_s": 7.667,
+  "start_f30": 172,
+  "len_frames_native": 46,
+  "len_f30": 58,
+  "kind": "picture",
+  "luma_mean": 112.5,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 4,
+  "start_s": 7.667,
+  "end_s": 11.292,
+  "start_f30": 230,
+  "len_frames_native": 87,
+  "len_f30": 109,
+  "kind": "picture",
+  "luma_mean": 125.6,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 5,
+  "start_s": 11.292,
+  "end_s": 13.208,
+  "start_f30": 339,
+  "len_frames_native": 46,
+  "len_f30": 57,
+  "kind": "picture",
+  "luma_mean": 120.2,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 6,
+  "start_s": 13.208,
+  "end_s": 15.208,
+  "start_f30": 396,
+  "len_frames_native": 48,
+  "len_f30": 60,
+  "kind": "picture",
+  "luma_mean": 114.0,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 7,
+  "start_s": 15.208,
+  "end_s": 19.0,
+  "start_f30": 456,
+  "len_frames_native": 91,
+  "len_f30": 114,
+  "kind": "picture",
+  "luma_mean": 90.7,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 8,
+  "start_s": 19.0,
+  "end_s": 26.833,
+  "start_f30": 570,
+  "len_frames_native": 188,
+  "len_f30": 235,
+  "kind": "picture",
+  "luma_mean": 116.7,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 9,
+  "start_s": 26.833,
+  "end_s": 30.583,
+  "start_f30": 805,
+  "len_frames_native": 90,
+  "len_f30": 113,
+  "kind": "picture",
+  "luma_mean": 115.6,
+  "fade_in": false,
+  "fade_out": false
+ }
+]

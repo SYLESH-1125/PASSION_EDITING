@@ -1,0 +1,14 @@
+[
+ {
+  "i": 0,
+  "start_s": 0.0,
+  "end_s": 13.767,
+  "start_f30": 0,
+  "len_frames_native": 413,
+  "len_f30": 413,
+  "kind": "picture",
+  "luma_mean": 105.4,
+  "fade_in": false,
+  "fade_out": false
+ }
+]

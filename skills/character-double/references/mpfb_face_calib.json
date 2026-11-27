@@ -1,0 +1,52 @@
+{
+ "vertex_of": {
+  "top": 18730,
+  "chin": 5296,
+  "cheek_r": 5186,
+  "cheek_l": 12286,
+  "jaw_r": 5240,
+  "jaw_l": 11849,
+  "eye_r_out": 14912,
+  "eye_r_in": 71,
+  "eye_l_in": 14861,
+  "eye_l_out": 14787,
+  "nose_tip": 302,
+  "nose_bridge": 135,
+  "subnasale": 7079,
+  "alar_r": 5056,
+  "alar_l": 11753,
+  "mouth_r": 3736,
+  "mouth_l": 10404,
+  "lip_top": 455,
+  "lip_bot": 492,
+  "brow_r": 18947,
+  "brow_l": 18733
+ },
+ "px_error": {
+  "top": 3.94,
+  "chin": 3.19,
+  "cheek_r": 6.26,
+  "cheek_l": 2.94,
+  "jaw_r": 9.94,
+  "jaw_l": 11.09,
+  "eye_r_out": 1.92,
+  "eye_r_in": 2.7,
+  "eye_l_in": 2.97,
+  "eye_l_out": 2.81,
+  "nose_tip": 5.25,
+  "nose_bridge": 4.72,
+  "subnasale": 1.65,
+  "alar_r": 2.91,
+  "alar_l": 3.7,
+  "mouth_r": 1.98,
+  "mouth_l": 2.85,
+  "lip_top": 3.85,
+  "lip_bot": 2.37,
+  "brow_r": 5.81,
+  "brow_l": 4.59
+ },
+ "image": [
+  1024,
+  1024
+ ]
+}

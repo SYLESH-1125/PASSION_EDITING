@@ -1,0 +1,86 @@
+[
+ {
+  "i": 0,
+  "start_s": 0.0,
+  "end_s": 2.833,
+  "start_f30": 0,
+  "len_frames_native": 68,
+  "len_f30": 85,
+  "kind": "picture",
+  "luma_mean": 52.7,
+  "fade_in": true,
+  "fade_out": false
+ },
+ {
+  "i": 1,
+  "start_s": 2.833,
+  "end_s": 5.667,
+  "start_f30": 85,
+  "len_frames_native": 68,
+  "len_f30": 85,
+  "kind": "picture",
+  "luma_mean": 49.1,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 2,
+  "start_s": 5.667,
+  "end_s": 8.5,
+  "start_f30": 170,
+  "len_frames_native": 68,
+  "len_f30": 85,
+  "kind": "picture",
+  "luma_mean": 22.6,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 3,
+  "start_s": 8.5,
+  "end_s": 11.375,
+  "start_f30": 255,
+  "len_frames_native": 69,
+  "len_f30": 86,
+  "kind": "picture",
+  "luma_mean": 82.6,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 4,
+  "start_s": 11.375,
+  "end_s": 16.833,
+  "start_f30": 341,
+  "len_frames_native": 131,
+  "len_f30": 164,
+  "kind": "picture",
+  "luma_mean": 77.9,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 5,
+  "start_s": 16.833,
+  "end_s": 18.25,
+  "start_f30": 505,
+  "len_frames_native": 34,
+  "len_f30": 43,
+  "kind": "picture",
+  "luma_mean": 25.1,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 6,
+  "start_s": 18.25,
+  "end_s": 27.0,
+  "start_f30": 548,
+  "len_frames_native": 210,
+  "len_f30": 262,
+  "kind": "picture",
+  "luma_mean": 12.2,
+  "fade_in": false,
+  "fade_out": false
+ }
+]

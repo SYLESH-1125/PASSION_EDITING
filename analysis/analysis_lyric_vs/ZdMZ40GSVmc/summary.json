@@ -1,0 +1,139 @@
+{
+ "file": "ZdMZ40GSVmc.mp4",
+ "fps": 24.0,
+ "fps_str": "24/1",
+ "w": 1280,
+ "h": 536,
+ "duration": 231.526168,
+ "frames": 5555,
+ "cuts": 148,
+ "letterbox_px": [
+  0,
+  0
+ ],
+ "active_aspect": 2.39,
+ "shot_len_f30": {
+  "median": 38.0,
+  "mean": 46.9,
+  "p10": 14.3,
+  "p90": 88.2000000000001,
+  "min": 2,
+  "max": 210
+ },
+ "cuts_per_min": 38.4,
+ "black_runs": [
+  {
+   "start_s": 0.0,
+   "start_f30": 0,
+   "len_f30": 18
+  },
+  {
+   "start_s": 230.792,
+   "start_f30": 6924,
+   "len_f30": 20
+  }
+ ],
+ "white_flashes": [
+  {
+   "start_s": 173.917,
+   "start_f30": 5218,
+   "len_native": 1
+  },
+  {
+   "start_s": 174.0,
+   "start_f30": 5220,
+   "len_native": 1
+  },
+  {
+   "start_s": 227.792,
+   "start_f30": 6834,
+   "len_native": 72
+  }
+ ],
+ "cuts_on_audio_onset_ratio": 0.236,
+ "onset_chance_ratio": 0.189,
+ "audio": {
+  "bpm_est": 62.1,
+  "onsets": 269,
+  "silences": [
+   {
+    "start_s": 0.0,
+    "start_f30": 0,
+    "len_f30": 145
+   },
+   {
+    "start_s": 8.433,
+    "start_f30": 253,
+    "len_f30": 15
+   },
+   {
+    "start_s": 11.833,
+    "start_f30": 355,
+    "len_f30": 43
+   },
+   {
+    "start_s": 13.8,
+    "start_f30": 414,
+    "len_f30": 9
+   },
+   {
+    "start_s": 229.2,
+    "start_f30": 6876,
+    "len_f30": 69
+   }
+  ],
+  "peak_db": -1.8
+ },
+ "pacing_curve": [
+  {
+   "decile": 0,
+   "cuts": 8,
+   "mean_len_f30": 90.9
+  },
+  {
+   "decile": 1,
+   "cuts": 21,
+   "mean_len_f30": 31.2
+  },
+  {
+   "decile": 2,
+   "cuts": 17,
+   "mean_len_f30": 42.4
+  },
+  {
+   "decile": 3,
+   "cuts": 13,
+   "mean_len_f30": 57.8
+  },
+  {
+   "decile": 4,
+   "cuts": 12,
+   "mean_len_f30": 51.4
+  },
+  {
+   "decile": 5,
+   "cuts": 22,
+   "mean_len_f30": 31.4
+  },
+  {
+   "decile": 6,
+   "cuts": 18,
+   "mean_len_f30": 39.9
+  },
+  {
+   "decile": 7,
+   "cuts": 11,
+   "mean_len_f30": 57.4
+  },
+  {
+   "decile": 8,
+   "cuts": 14,
+   "mean_len_f30": 49.6
+  },
+  {
+   "decile": 9,
+   "cuts": 8,
+   "mean_len_f30": 69.2
+  }
+ ]
+}

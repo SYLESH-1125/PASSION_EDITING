@@ -1,0 +1,33 @@
+# media & heavy artifacts - never commit
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4a
+*.wav
+*.mp3
+*.blend
+*.blend1
+*.zip
+*.task
+*.tflite
+*.onnx
+*.pth
+*.pt
+*.npy
+*.png
+*.jpg
+*.jpeg
+*.webp
+# environments / caches
+venv*/
+.venv/
+__pycache__/
+engines/LivePortrait/
+engines/blender_extensions/
+engines/assetpacks/
+refs/
+test/
+characters/
+*.log
+.env

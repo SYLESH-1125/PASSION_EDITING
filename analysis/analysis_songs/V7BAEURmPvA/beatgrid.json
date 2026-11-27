@@ -1,0 +1,83 @@
+{
+ "summary": {
+  "bpm": 147.66,
+  "beat_len_f30": 12.19,
+  "beat_confidence": 4.84,
+  "cuts": 10,
+  "on_beat_ratio": 0.5,
+  "on_beat_or_half_ratio": 0.7,
+  "chance_on_beat": 0.246,
+  "chance_on_beat_or_half": 0.492,
+  "bar_share_of_on_beat": 0.8,
+  "positions": {
+   "half": 2,
+   "bar": 4,
+   "off": 3,
+   "beat": 1
+  },
+  "mean_signed_offset_on_grid_f30": -0.2,
+  "shot_len_beats_median": 9.33,
+  "shot_len_beats_hist": {
+   "9.5": 2,
+   "4.0": 1,
+   "22.5": 1,
+   "0.5": 1,
+   "7.0": 1,
+   "32.5": 1,
+   "16.0": 1,
+   "15.0": 1
+  }
+ },
+ "cuts": [
+  {
+   "t": 2.75,
+   "off_f30": -5.1,
+   "pos": "half"
+  },
+  {
+   "t": 6.542,
+   "off_f30": -1.4,
+   "pos": "bar"
+  },
+  {
+   "t": 8.208,
+   "off_f30": 0.17,
+   "pos": "bar"
+  },
+  {
+   "t": 17.333,
+   "off_f30": 5.9,
+   "pos": "half"
+  },
+  {
+   "t": 21.125,
+   "off_f30": -2.24,
+   "pos": "off"
+  },
+  {
+   "t": 21.25,
+   "off_f30": 1.51,
+   "pos": "off"
+  },
+  {
+   "t": 24.083,
+   "off_f30": 1.34,
+   "pos": "beat"
+  },
+  {
+   "t": 37.375,
+   "off_f30": -0.8,
+   "pos": "bar"
+  },
+  {
+   "t": 43.875,
+   "off_f30": -0.32,
+   "pos": "bar"
+  },
+  {
+   "t": 50.042,
+   "off_f30": 1.83,
+   "pos": "off"
+  }
+ ]
+}

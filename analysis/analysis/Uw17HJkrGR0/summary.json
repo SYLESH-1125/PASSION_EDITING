@@ -1,0 +1,163 @@
+{
+ "file": "Uw17HJkrGR0.mp4",
+ "fps": 24.0,
+ "fps_str": "24/1",
+ "w": 1280,
+ "h": 720,
+ "duration": 48.134966,
+ "frames": 1154,
+ "cuts": 30,
+ "letterbox_px": [
+  88,
+  88
+ ],
+ "active_aspect": 2.35,
+ "shot_len_f30": {
+  "median": 39.0,
+  "mean": 58.2,
+  "p10": 21.0,
+  "p90": 121.19999999999999,
+  "min": 3,
+  "max": 162
+ },
+ "cuts_per_min": 37.4,
+ "black_runs": [
+  {
+   "start_s": 0.0,
+   "start_f30": 0,
+   "len_f30": 11
+  },
+  {
+   "start_s": 1.667,
+   "start_f30": 50,
+   "len_f30": 15
+  },
+  {
+   "start_s": 3.458,
+   "start_f30": 104,
+   "len_f30": 15
+  },
+  {
+   "start_s": 5.167,
+   "start_f30": 155,
+   "len_f30": 17
+  },
+  {
+   "start_s": 7.125,
+   "start_f30": 214,
+   "len_f30": 25
+  },
+  {
+   "start_s": 9.792,
+   "start_f30": 294,
+   "len_f30": 17
+  },
+  {
+   "start_s": 17.5,
+   "start_f30": 525,
+   "len_f30": 9
+  },
+  {
+   "start_s": 18.667,
+   "start_f30": 560,
+   "len_f30": 10
+  },
+  {
+   "start_s": 19.75,
+   "start_f30": 592,
+   "len_f30": 26
+  },
+  {
+   "start_s": 29.667,
+   "start_f30": 890,
+   "len_f30": 6
+  },
+  {
+   "start_s": 30.875,
+   "start_f30": 926,
+   "len_f30": 23
+  },
+  {
+   "start_s": 36.25,
+   "start_f30": 1088,
+   "len_f30": 8
+  },
+  {
+   "start_s": 39.917,
+   "start_f30": 1198,
+   "len_f30": 6
+  }
+ ],
+ "white_flashes": [],
+ "cuts_on_audio_onset_ratio": 0.2,
+ "onset_chance_ratio": 0.207,
+ "audio": {
+  "bpm_est": 85.7,
+  "onsets": 61,
+  "silences": [
+   {
+    "start_s": 0.0,
+    "start_f30": 0,
+    "len_f30": 12
+   },
+   {
+    "start_s": 44.967,
+    "start_f30": 1349,
+    "len_f30": 95
+   }
+  ],
+  "peak_db": -2.0
+ },
+ "pacing_curve": [
+  {
+   "decile": 0,
+   "cuts": 2,
+   "mean_len_f30": 39.0
+  },
+  {
+   "decile": 1,
+   "cuts": 1,
+   "mean_len_f30": 24.0
+  },
+  {
+   "decile": 2,
+   "cuts": 2,
+   "mean_len_f30": 33.5
+  },
+  {
+   "decile": 3,
+   "cuts": 2,
+   "mean_len_f30": 22.5
+  },
+  {
+   "decile": 4,
+   "cuts": 3,
+   "mean_len_f30": 47.0
+  },
+  {
+   "decile": 5,
+   "cuts": 1,
+   "mean_len_f30": 134.0
+  },
+  {
+   "decile": 6,
+   "cuts": 2,
+   "mean_len_f30": 96.0
+  },
+  {
+   "decile": 7,
+   "cuts": 1,
+   "mean_len_f30": 102.0
+  },
+  {
+   "decile": 8,
+   "cuts": 0,
+   "mean_len_f30": null
+  },
+  {
+   "decile": 9,
+   "cuts": 1,
+   "mean_len_f30": 90.0
+  }
+ ]
+}

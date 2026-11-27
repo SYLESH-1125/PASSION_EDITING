@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "start_s": 0.0,
+  "end_s": 18.0,
+  "start_f30": 0,
+  "len_frames_native": 432,
+  "len_f30": 540,
+  "kind": "picture",
+  "luma_mean": 51.3,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 1,
+  "start_s": 18.0,
+  "end_s": 20.667,
+  "start_f30": 540,
+  "len_frames_native": 64,
+  "len_f30": 80,
+  "kind": "picture",
+  "luma_mean": 125.9,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 2,
+  "start_s": 20.667,
+  "end_s": 23.583,
+  "start_f30": 620,
+  "len_frames_native": 70,
+  "len_f30": 88,
+  "kind": "picture",
+  "luma_mean": 31.7,
+  "fade_in": false,
+  "fade_out": false
+ },
+ {
+  "i": 3,
+  "start_s": 23.583,
+  "end_s": 25.042,
+  "start_f30": 708,
+  "len_frames_native": 35,
+  "len_f30": 43,
+  "kind": "text_on_black?",
+  "luma_mean": 12.7,
+  "fade_in": false,
+  "fade_out": false
+ }
+]
