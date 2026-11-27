@@ -30,9 +30,20 @@ black-and-white corridor dance, sunflower field intercut with the dance from 168
 - UE5 recreation: same locked camera, rain, pairs of characters swapped by hard cuts every 1.5-6 s, hands meet at
   the end (~13.5 s of 13.8 s). The Blender animatic (PrototypesOfPrakash) used a locked camera, grey mannequins.
 
-## Template
-scripts/scene_sunflower_reach.py A.blend B.blend out.blend [--meet-frame 199] [--frames 376]
--> procedural sunflower field (GN scatter + per-flower wind), treeline, overcast world, 85 mm locked camera,
-IK hand targets meeting at the measured frame. Verified blocking + meet frame on 2026-11-27 (test doubles).
-TODO before delivery: real sunflower asset/material (disc currently renders green), HDRI sky + treeline,
-foreground density, rain option, colour grade to the reference.
+## Template (verified 2026-11-27, look v12)
+`BL -b -P scripts/scene_sunflower_reach.py -- A.blend B.blend out.blend [--meet-frame 199 --frames 376 --hdri-rot 120 --samples 64]`
+Needs CC0 HDRIs (Poly Haven) in engines/hdri: kloofendal_overcast_puresky_4k (lights the scene) and
+kloofendal_48d_partly_cloudy_puresky_4k (sky the camera sees, tinted mint).
+Layers, front to back:
+1. foreground band (scripts/vizhi_dress.py): tall flowers 2.8-5.0 m from the lens, heads ~0.25 m below lens height, f/1.4 -> big soft gold shapes in the lower half
+2. near field: procedural sunflowers (scripts/sunflower_asset.py, 4 variants) GN Poisson scatter, heads turned +-1.35 rad, noise wind
+3. couple at 9 m, side-on, IK hands meet at z 1.46 on the meet frame; look-at, breathing, blinks, smile after the meet
+4. far field carpet plane (matte), treeline of 600 clump trees at 225-261 m
+5. sky: camera-ray split world
+Look (scripts/vizhi_look.py + vizhi_look.json, applied on a built scene so tests take ~70 s, not a 6 min rebuild):
+mist-pass aerial haze (strength 0.14, mint-grey), AgX Punchy, lift/gamma/gain warm gain, saturation 1.08, bloom 0.10,
+lens distortion -0.008 + dispersion 0.004, vignette 0.2. Technique adapted from the blender-forest skill's look.py.
+Test a change: `BL -b shot.blend -P scripts/vizhi_dress.py -P scripts/vizhi_look.py -P render_one.py -- out.png 199 50`
+Final: `BL -b shot.blend -P scripts/render_frames.py -- OUTDIR --pct 100 --samples 64` (resumable, skips done frames), then ffmpeg 24 fps.
+Remaining gap vs the original: the doubles themselves (placeholder test doubles look CG) - final likeness comes from the real
+people's photos; sky slightly bluer than the reference.

@@ -1,0 +1,10 @@
+{
+ "world": {"light_strength": 1.35, "sky_cam_strength": 1.9, "sky_tint": [0.86, 1.0, 0.78]},
+ "camera": {"fstop": 1.4, "blades": 0, "shutter": 0.5},
+ "colour": {"look": "AgX - Punchy", "exposure": 0.0, "gamma": 1.0},
+ "haze": {"start": 30.0, "depth": 420.0, "strength": 0.14, "color": [0.52, 0.62, 0.55]},
+ "glare": {"threshold": 1.0, "strength": 0.10, "size": 0.5},
+ "grade": {"lift": [0.99, 1.01, 1.0], "gamma": [1.0, 1.01, 0.99], "gain": [1.03, 1.02, 0.95], "saturation": 1.08},
+ "lens": {"distortion": -0.008, "dispersion": 0.004},
+ "vignette": 0.2
+}

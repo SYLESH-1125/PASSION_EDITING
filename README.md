@@ -16,6 +16,29 @@ Intel Arc 140V, NPU), Windows 11.
 
 Install the skills: copy `skills/*` to `~/.claude/skills/`.
 
+### Third-party Blender skills used alongside (not vendored here: clone them yourself)
+Installed into `~/.claude/skills/` with a name prefix so they don't clash with existing skills:
+| prefix | repo |
+| --- | --- |
+| (as is) | https://github.com/mromidev/claude-blender-skills (blender-film, blender-forest, blender-car-film) |
+| `ax-` | https://github.com/arjun988/blender-skills |
+| `jo-` | https://github.com/jithinolickal/blender |
+| `af-` | https://github.com/AndreiFlau/blender-mcp-skill |
+| `kb-` | https://github.com/kevinbadi/blender-skills |
+| `cr-` | https://github.com/calebrisc/blender-modeler |
+| `sr-` | https://github.com/SamuelAsherRivello/ai-skills-blender |
+
+The Vizhi sunflower look pass (`character/tools/vizhi_look.py`) adapts blender-forest's mist-haze / bloom / lens / vignette
+compositor and follows the ax-compositing and ax-lookdev rules (AgX-aware grade, one variable per test pass).
+
+### Vizhi sunflower shot (shot 35 hand reach)
+```
+blender -b -P character/tools/scene_sunflower_reach.py -- A.blend B.blend shot.blend --hdri-rot 120
+blender -b shot.blend -P character/tools/vizhi_dress.py -P character/tools/vizhi_look.py -P character/tools/render_one.py -- test.png 199 50
+blender -b shot.blend -P character/tools/render_frames.py -- frames/ --pct 100 --samples 24 --fast   # ~103 s/frame at 1620x1080 on Arc 140V
+ffmpeg -framerate 24 -i frames/f_%04d.png -c:v libx264 -crf 14 -pix_fmt yuv420p shot.mp4
+```
+
 ## Not included (on purpose)
 - Reference videos and frames taken from them (copyrighted). `analysis/REFERENCES.md` lists them; fetch privately with yt-dlp if needed.
 - Model weights and packs (re-downloadable): MediaPipe models (`face_landmarker.task`, `pose_landmarker_heavy.task`,
