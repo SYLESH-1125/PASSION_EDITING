@@ -28,6 +28,22 @@ Installed into `~/.claude/skills/` with a name prefix so they don't clash with e
 | `cr-` | https://github.com/calebrisc/blender-modeler |
 | `sr-` | https://github.com/SamuelAsherRivello/ai-skills-blender |
 
+Character-sheet and AI-video skills (route 3 of character-double: Blender clay control video -> photoreal AI video):
+| prefix | repo |
+| --- | --- |
+| `ai-` | https://github.com/AIcentury/claude-higgsfield-skill (packaged `Higgsfield.skill`: character sheets, storyboards, Seedance/Kling prompts) |
+| `rnh-` | https://github.com/robonuggets/higgsfield-skill |
+| `px-` | https://github.com/pixelab-ch/higgsfield-skills |
+| `om-` | https://github.com/mojomast/open-higgsfield-skills (open weights: Wan VACE, LTX, FLUX Klein via ComfyUI / Colab) |
+| `ac-` | https://github.com/alchaincyf/seedance-skill (white-model driven Seedance) |
+| `op-` | https://github.com/opcspace/blender-seedance-skills |
+| `tk-` | https://github.com/timkoda/seedance-skill |
+| `rns-` | https://github.com/robonuggets/seedance-skill |
+| `gy-` | https://github.com/baicuya/geying-character-skill |
+| `kv-` | https://github.com/markkirby125/kirby-volumetric-character-consistency |
+| `cc-` | https://github.com/divolleggett/character-consistency-skill |
+| `kl-` | https://github.com/wangdinwei/kling-ai-skills |
+
 The Vizhi sunflower look pass (`character/tools/vizhi_look.py`) adapts blender-forest's mist-haze / bloom / lens / vignette
 compositor and follows the ax-compositing and ax-lookdev rules (AgX-aware grade, one variable per test pass).
 

@@ -19,7 +19,7 @@ Photos in -> a character sheet you can trust -> a Blender double -> real human m
 | --- | --- | --- |
 | Blender double (this skill, verified) | high-end CG character with the person's proportions, skin tone, face ratios; any camera, any move | local: Blender 5.3 + MPFB |
 | Photoreal portrait animation | the actual photo moving: expressions, head turns, talking (head and shoulders) | local: LivePortrait on the Intel Arc GPU, `S:\PROJECTS\editor\engines\lp_xpu.py` (InsightFace replaced by MediaPipe so it is usable commercially). Its first run was blocked by the permission check: the user runs it or allows it |
-| Photoreal full-body motion | person's photo doing a full move | needs a video diffusion model (Wan 2.1 VACE 1.3B, ~17 GB); not installed yet; slow on this laptop |
+| Photoreal AI video (route 3) | the real person, photoreal, moving exactly as our Blender shot (camera, blocking, timing) | Blender shot -> `scripts/clay_pass.py` white-model control video -> Seedance / Kling / Higgsfield online, or Wan VACE / LTX open weights on Colab. Full steps, skills to use and the Vizhi prompt: `references/ai-video-route.md` |
 
 ## This machine
 - Python with mediapipe + playwright: `~/.claude/skills/video-studio-core/.venv/Scripts/python.exe` (= PY)
@@ -67,4 +67,4 @@ Photos in -> a character sheet you can trust -> a Blender double -> real human m
 
 ## Files
 scripts: charsheet.py · capture.py · calibrate.py · blender_install_packs.py · blender_refs.py · blender_double.py ·
-blender_capture.py · blender_render.py · references: photo-guide.md · sheet-spec.md · mpfb_face_calib.json
+blender_capture.py · blender_render.py · clay_pass.py · sunflower_asset.py · scene_sunflower_reach.py · vizhi_dress.py · vizhi_look.py(+.json) · render_frames.py · render_one.py · references: ai-video-route.md · vizhi_sunflower_reach.md · photo-guide.md · sheet-spec.md · mpfb_face_calib.json
